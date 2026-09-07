@@ -17,5 +17,3 @@ La aplicación contará con una sección para clientes y una sección administra
 - [[Entregable 1]]
 - [[Guía de estilo de programación]]
 - [[Reglas de programación]]
-- [[Funcionalidades]]
-- [[Pantallazos]]
