@@ -43,6 +43,7 @@ La aplicación permitirá que el cliente encuentre plantas acordes con sus neces
 
 
 ## 4. Diagrama de arquitectura MVC
+<img width="1355" height="681" alt="image" src="https://github.com/user-attachments/assets/80880851-ae66-4a63-9c17-2b3d844e7ee2" />
 
 
 
