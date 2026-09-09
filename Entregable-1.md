@@ -2,9 +2,10 @@
 
 ## 1. Logo e identidad del equipo
 
-**Nombre del equipo:** 
+El Rincon De Las Plantas
 
-**Logo:** 
+<img width="1600" height="705" alt="62833483-5dee-409f-b493-70fdcf80b096" src="https://github.com/user-attachments/assets/eb29fe61-fc5d-4d8d-9962-d284bce9aa34" />
+
 
 
 ## 2. Modelo verbal definitivo
