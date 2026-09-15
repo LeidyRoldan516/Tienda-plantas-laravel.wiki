@@ -39,6 +39,7 @@ La propuesta busca ayudar a las personas a encontrar plantas apropiadas para sus
 La aplicación permitirá que el cliente encuentre plantas acordes con sus necesidades y condiciones, incluso si tiene poca experiencia en su cuidado. También facilitará la administración del catálogo y de los pedidos.
 
 ## 3. Diagrama de clases
+<img width="6988" height="3578" alt="Librería en línea - Diagrama de clases (1)" src="https://github.com/user-attachments/assets/fb31bd20-5694-420b-8718-cd763d43d9d9" />
 
 
 
