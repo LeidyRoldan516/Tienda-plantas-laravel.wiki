@@ -1,43 +1,48 @@
-# Pantallazos
+# Pantallazos de la aplicación
 
-En esta página se presentarán evidencias visuales de las tres secciones más importantes de la tienda de plantas.
+Las siguientes capturas muestran tres secciones principales de El Rincón de las Plantas, probadas con datos ficticios en una instalación local de Laravel y MySQL.
 
-Los pantallazos se agregarán cuando las secciones estén implementadas y cuenten con información ficticia suficiente para demostrar su funcionamiento.
+## 1. Catálogo de plantas
 
-## 1. Catálogo y búsqueda de plantas
+El cliente puede consultar las plantas disponibles, buscar por nombre y filtrar por categoría. La captura muestra un filtro aplicado y los resultados obtenidos.
 
-Esta evidencia mostrará la sección que utiliza el cliente para consultar las plantas disponibles, realizar búsquedas y acceder a la información detallada de cada producto.
+<img width="921" height="524" alt="image" src="https://github.com/user-attachments/assets/ea53bcbb-5ab9-4a56-bf60-8e6f0a31ed4a" />
 
-**Estado:** pendiente de implementación y captura.
+<img width="921" height="518" alt="image" src="https://github.com/user-attachments/assets/f7eaf678-3051-4c82-8600-8cffa8559907" />
 
-> Aquí se agregará el pantallazo del catálogo de plantas.
 
-## 2. Recomendaciones personalizadas
+## 2. Sección del cliente
 
-Esta evidencia mostrará el formulario de preferencias del cliente y los resultados generados mediante el servicio externo de inteligencia artificial.
+### Carrito de compras
 
-**Estado:** pendiente de implementación y captura.
+El cliente puede añadir plantas al carrito, modificar las cantidades y consultar el total. Se verificó que, al actualizar una cantidad, el subtotal y el total se recalculan correctamente.
 
-> Aquí se agregará el pantallazo de las recomendaciones personalizadas.
+<img width="921" height="444" alt="image" src="https://github.com/user-attachments/assets/b476cf32-a961-49e0-9388-179e7812da35" />
+
+### Pedidos
+
+Al confirmar la compra, se crea un pedido con el detalle de las plantas y el total. Se verificó que el pedido aparece en «Mis pedidos» y que el carrito queda vacío tras la confirmación.
+
+<img width="921" height="449" alt="image" src="https://github.com/user-attachments/assets/11212573-ed2f-46a0-8c6a-e45641389a91" />
+
+
+### Recomendaciones personalizadas
+
+El cliente guarda sus preferencias y recibe sugerencias de plantas existentes en el catálogo, acompañadas de una explicación generada mediante el servicio de IA.
+
+<img width="1919" height="1076" alt="image" src="https://github.com/user-attachments/assets/07e1e417-0afb-4a13-8fb8-9ff92cd32e9e" />
+
+
+<img width="921" height="517" alt="image" src="https://github.com/user-attachments/assets/f448146c-40e6-469e-86d8-5c61d31b19e1" />
+
 
 ## 3. Panel de administración
 
-Esta evidencia mostrará el panel administrativo y uno de los CRUD implementados, como la administración de plantas o categorías.
+El acceso al panel está reservado a usuarios administradores. Desde allí se gestionan categorías y plantas en vistas independientes de la tienda del cliente. Se probaron la creación, edición y eliminación de una planta ficticia.
 
-**Estado:** pendiente de implementación y captura.
+<img width="921" height="465" alt="image" src="https://github.com/user-attachments/assets/82c3a7e3-1a62-46aa-8347-e1179b6bee78" />
 
-> Aquí se agregará el pantallazo del panel de administración.
 
-## Requisitos para las capturas
-
-Antes de agregar cada pantallazo se deberá comprobar que:
-
-- La sección funcione correctamente.
-- La información mostrada corresponda a datos ficticios.
-- No aparezcan contraseñas, credenciales o datos privados.
-- La imagen sea legible.
-- Se muestre claramente la funcionalidad correspondiente.
-- No aparezcan errores de programación o elementos incompletos.
 
 ---
 
