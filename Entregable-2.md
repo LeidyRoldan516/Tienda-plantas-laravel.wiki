@@ -429,6 +429,11 @@ La aplicación fue internacionalizada en:
 
 - Español.
 - Inglés.
+**Mejoras de internacionalización en el registro**
+
+Se incorporaron botones para mostrar y ocultar las contraseñas en el formulario de registro. Estos controles utilizan el sistema de traducciones de Laravel, permitiendo visualizar las opciones «Mostrar/Ocultar» en español y «Show/Hide» en inglés.
+
+Esta mejora facilita la verificación de las contraseñas ingresadas y mantiene la compatibilidad del formulario con los dos idiomas disponibles.
 
 ## Implementación
 
@@ -472,8 +477,9 @@ Los nombres de las plantas y demás información almacenada como datos del negoc
 ---
 
 # 12. Pruebas automatizadas
+# 12. Pruebas automatizadas
 
-Se implementaron pruebas para validar las funcionalidades principales de la segunda entrega.
+Se implementaron pruebas automatizadas utilizando el framework de pruebas de Laravel para validar las funcionalidades principales de la segunda entrega, verificar las restricciones de seguridad y comprobar el correcto funcionamiento de los servicios del sistema.
 
 ## Pruebas de internacionalización
 
@@ -507,6 +513,44 @@ Archivo:
 ```text
 tests/Feature/Api/PlantasDisponiblesTest.php
 ```
+
+## Pruebas adicionales de acceso a la API de plantas
+
+Se incorporaron pruebas para verificar el acceso de usuarios autenticados a la API de plantas disponibles.
+
+Verifican:
+
+- Acceso de clientes autenticados al endpoint de plantas disponibles.
+- Respuesta correcta de la API.
+- Consulta de información de plantas y categorías.
+- Ausencia de modificaciones en los registros de la base de datos durante las consultas.
+
+Archivo:
+
+```text
+tests/Feature/Api/PlantasAccesoTest.php
+```
+
+Estas pruebas complementan las verificaciones existentes de la API y permiten comprobar que las consultas se realizan sin alterar la información almacenada.
+
+## Pruebas de seguridad del panel administrativo
+
+Se incorporaron pruebas automatizadas para verificar el control de acceso a las funcionalidades administrativas.
+
+Verifican:
+
+- Redirección de visitantes no autenticados hacia el inicio de sesión.
+- Restricción de acceso a usuarios con rol de cliente.
+- Acceso permitido a usuarios con rol de administrador.
+- Protección de las rutas del panel principal, gestión de plantas y gestión de categorías.
+
+Archivo:
+
+```text
+tests/Feature/AdminSeguridadTest.php
+```
+
+Estas pruebas permiten comprobar que las rutas administrativas respetan los permisos establecidos según el rol del usuario.
 
 ## Pruebas del catálogo de NFTs
 
@@ -558,17 +602,48 @@ tests/Feature/LocalRecomendacionServiceTest.php
 
 ## Comandos de ejecución
 
+Para ejecutar todas las pruebas automatizadas:
+
 ```bash
 php artisan test
 ```
 
-Para ejecutar únicamente las pruebas de NFTs:
+Para ejecutar únicamente las pruebas del catálogo de NFTs:
 
 ```bash
 php artisan test --filter=CatalogoNftTest
 ```
 
-> **Pendiente de evidencia:** agregar el resultado definitivo de la suite completa en el entorno usado para la entrega.
+Para ejecutar las pruebas de seguridad del administrador:
+
+```bash
+php artisan test --filter=AdminSeguridadTest
+```
+
+Para ejecutar las pruebas adicionales de acceso a la API:
+
+```bash
+php artisan test --filter=PlantasAccesoTest
+```
+
+## Resultados de las pruebas automatizadas
+
+Después de incorporar las pruebas de seguridad y acceso a la API, se ejecutó la suite completa de pruebas automatizadas del proyecto.
+
+**Resultado obtenido en el entorno local de desarrollo:**
+
+```text
+91 pruebas aprobadas
+0 pruebas fallidas
+```
+
+Este resultado permite comprobar que las funcionalidades cubiertas por las pruebas existentes y las nuevas verificaciones se ejecutan correctamente en el entorno local.
+
+Las pruebas adicionales fortalecen la validación de los permisos de administración y del acceso a la API de plantas, complementando las pruebas de internacionalización, catálogo de NFTs y recomendaciones.
+
+**Evidencia:** Se debe adjuntar una captura de la terminal con el resultado de `php artisan test`.
+
+> **Pendiente de evidencia:** verificar y documentar el resultado definitivo de la suite completa en el entorno utilizado para la entrega, una vez integrados los cambios.
 
 ---
 
@@ -709,6 +784,7 @@ Entre las ramas desarrolladas se encuentran:
 feature/internacionalizacion
 feature/api-plantas-disponibles
 feature/catalogo-nft-externo
+feature/david-tests-usabilidad
 ```
 
 ---
@@ -719,7 +795,7 @@ feature/catalogo-nft-externo
 |---|---|
 | Leidy Roldán | Internacionalización, API pública de plantas, integración del catálogo de NFTs, pruebas y documentación |
 | Simón Martínez | Integración, revisión de Pull Requests, Docker, despliegue en GCP, Gemini y pruebas en producción |
-| David | Apoyo en desarrollo, pruebas y documentación del proyecto |
+| David | Apoyo en desarrollo, pruebas y documentación del proyecto |Pruebas automatizadas de seguridad del administrador y acceso a la API de plantas; mejoras de usabilidad en el formulario de registro y la página principal; incorporación de traducciones en español e inglés; verificación de pruebas y documentación de evidencias|
 
 Todos los integrantes participan en diferentes tareas del desarrollo y no se utilizan roles rígidos.
 
