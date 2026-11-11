@@ -680,6 +680,9 @@ La aplicación está desplegada en una máquina virtual de Google Cloud Platform
 El contenedor de producción ejecuta la aplicación Laravel y se comunica con el contenedor de MySQL.
 
 <img width="601" height="252" alt="image" src="https://github.com/user-attachments/assets/16d47a2c-d1a0-4d20-8793-98cc6b0a8020" />
+<img width="710" height="44" alt="image" src="https://github.com/user-attachments/assets/efb636b2-4dbc-416c-87ea-ce3e5d7496c6" />
+<img width="959" height="484" alt="image" src="https://github.com/user-attachments/assets/37924dd9-f6c0-4501-9f27-cb448c1a211a" />
+
 
 ---
 
