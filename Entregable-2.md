@@ -649,7 +649,7 @@ Las pruebas adicionales fortalecen la validación de los permisos de administrac
 
 # 13. Despliegue
 
-La aplicación utiliza Docker para mantener un entorno consistente entre desarrollo y producción.
+La aplicación utiliza Docker para mantener un entorno consistente entre desarrollo y producción. Se realiza la carga de la imagen de la aplicación en dockerhub y cada vez que se carga un nuevo tag tiene que actualizarse manualmente en le servidor de gcp.
 
 ## Componentes definidos
 
@@ -679,7 +679,7 @@ La aplicación está desplegada en una máquina virtual de Google Cloud Platform
 
 El contenedor de producción ejecuta la aplicación Laravel y se comunica con el contenedor de MySQL.
 
-> **Pendiente de Simón:** completar la explicación del proceso de despliegue, comandos utilizados, configuración de la máquina virtual y evidencias del funcionamiento de los contenedores.
+<img width="601" height="252" alt="image" src="https://github.com/user-attachments/assets/16d47a2c-d1a0-4d20-8793-98cc6b0a8020" />
 
 ---
 
